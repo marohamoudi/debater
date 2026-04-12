@@ -1,0 +1,27 @@
+{
+  "name": "yalaplay",
+  "version": "1.0.0",
+  "description": "YalaPlay 20-second product demo video",
+  "main": "index.js",
+  "remotion": {
+    "entryPoint": "src/Root.tsx"
+  },
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render YalaPlayDemo out/yalaplay-demo.mp4",
+    "still": "remotion still YalaPlayDemo out/still.png"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.448",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.448"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
+  }
+}
